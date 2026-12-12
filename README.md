@@ -1,10 +1,12 @@
-\<h1 align="center">Hi 👋, I'm Deepak Prajapat\</h1>
+# 👋 Hi, I'm Deepak Prajapat
 
-\<h3 align="center"> 🚀 Java Backend Developer | Full-Stack Software Developer \</h3>
+### 🚀 Java Backend Developer | Full-Stack Software Engineer
 
-\<p align="center">   Building secure, scalable, and maintainable software applications.   \<br/>   ☕ Java 23 • Spring Boot • Spring Security • PostgreSQL • Next.js \</p>
+Building secure, scalable, and maintainable software applications.
 
-\<p align="center">   \<a href="mailto\:deepakprajapat0603\@gmail.com">Email\</a> •   \<a href="[https://github.com/](https://github.com/)">GitHub\</a> \</p>
+**☕ Java 23 | Spring Boot | Spring Security | PostgreSQL | Next.js**
+
+📧 [Email](mailto:deepakprajapat0603@gmail.com) · 💻 [GitHub](https://github.com/DeepakPrajapat01)
 
 ---
 
